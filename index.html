@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ORYXO Studio, estudio independiente de videojuegos.">
+    <meta name="theme-color" content="#0B1423">
+    <title>ORYXO Studio | Videojuegos independientes</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(160deg, #10283B, #0B1423 55%);
+            color: #E8EDF5;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        header {
+            border-bottom: 1px solid #28415C;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo {
+            color: #4FC3F7;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 6px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        a {
+            color: #4FC3F7;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #FFB74D;
+        }
+
+        .hero {
+            max-width: 850px;
+            margin: auto;
+            padding: 100px 24px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            color: #4FC3F7;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 6vw, 64px);
+            line-height: 1.15;
+            margin: 24px 0;
+        }
+
+        .hero p {
+            color: #9DAFC4;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 24px;
+            padding: 14px 28px;
+            border-radius: 8px;
+            background: #4FC3F7;
+            color: #0B1423;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #81D4FA;
+            color: #0B1423;
+        }
+
+        .section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 32px 24px 64px;
+        }
+
+        .game-card {
+            background: #111B2C;
+            border: 1px solid #28415C;
+            border-radius: 16px;
+            padding: 32px;
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .game-icon {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            width: 160px;
+            flex-shrink: 0;
+        }
+
+        .cell {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #14283A;
+            border: 1px solid #28415C;
+            border-radius: 6px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .x {
+            color: #4FC3F7;
+        }
+
+        .o {
+            color: #FFB74D;
+        }
+
+        .game-info h3 {
+            font-size: 26px;
+            margin: 0 0 12px;
+        }
+
+        .game-info p {
+            color: #9DAFC4;
+        }
+
+        .status {
+            color: #FFB74D;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .privacy-link {
+            display: inline-block;
+            margin-top: 16px;
+            font-size: 14px;
+        }
+
+        footer {
+            border-top: 1px solid #28415C;
+            text-align: center;
+            padding: 32px 20px;
+            color: #9DAFC4;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 64px 20px;
+            }
+
+            .game-card {
+                flex-direction: column;
+                text-align: center;
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="#inicio">ORYXO</a>
+
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#juegos">Juegos</a>
+                <a href="#nosotros">Nosotros</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <span class="eyebrow">
+                ESTUDIO INDEPENDIENTE DE VIDEOJUEGOS
+            </span>
+
+            <h1>
+                Pequeños juegos.<br>
+                Grandes momentos.
+            </h1>
+
+            <p>
+                Experiencias diseñadas para disfrutar,
+                desafiar y conectar.
+            </p>
+
+            <a class="button" href="#juegos">
+                Nuestros juegos
+            </a>
+        </section>
+
+        <section class="section" id="juegos">
+            <h2>Nuestros juegos</h2>
+
+            <article class="game-card">
+
+                <div class="game-icon" aria-hidden="true">
+                    <div class="cell x">X</div>
+                    <div class="cell o">O</div>
+                    <div class="cell x">X</div>
+                    <div class="cell"></div>
+                    <div class="cell x">X</div>
+                    <div class="cell"></div>
+                    <div class="cell o">O</div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                </div>
+
+                <div class="game-info">
+                    <h3>Tres en Línea</h3>
+
+                    <p>
+                        El clásico juego de estrategia,
+                        reinventado con un diseño moderno.
+                        Desafía a tus amigos o enfrenta
+                        a la inteligencia artificial en
+                        tres niveles de dificultad.
+                    </p>
+
+                    <div class="status">
+                        Próximamente en Google Play
+                    </div>
+
+                    <a class="privacy-link"
+                       href="tres-en-linea/privacidad/">
+                        Política de privacidad
+                    </a>
+                </div>
+
+            </article>
+        </section>
+
+        <section class="section" id="nosotros">
+            <h2>Sobre ORYXO</h2>
+
+            <p>
+                Somos un estudio independiente enfocado
+                en crear videojuegos accesibles,
+                entretenidos y fáciles de disfrutar.
+                Creemos que las grandes experiencias
+                también pueden comenzar con ideas sencillas.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 ORYXO Studio.
+        Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
